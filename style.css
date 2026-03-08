@@ -1,0 +1,306 @@
+body{
+    background-color: aquamarine;
+}
+
+h1 {
+    color: brown;
+    background-color: yellow;
+    text-align: center;
+}
+.main {
+    width: 640px;
+    height: 640px;
+    background-color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.a {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+}
+
+.b {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 0;
+    left: 160px;
+}
+
+.c {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 0;
+    left: 320px;
+}
+.d {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 0;
+    left: 480px;
+}
+
+.e {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 160px;
+    left: 0;
+}
+
+.f {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    left: 0;
+}
+
+.g {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 480px;
+    left: 0;
+}
+
+.h {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 80px;
+}
+
+.i {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 240px;
+}
+
+.j {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 400px;
+}
+
+.k {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 560px;
+}
+
+.l {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 80px;
+    right: 0px;
+}
+
+.m {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 80px;
+    right: 160px;
+}
+
+.n {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 80px;
+    right: 320px;
+}
+
+.o {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 80px;
+    right: 480px;
+}
+
+.p {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 160px;
+    right: 400px;
+}
+.q {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 160px;
+    right: 240px;
+}
+.r {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 160px;
+    right: 80px;
+}
+
+.s {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 240px;
+    right: 0px;
+}
+.t {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 240px;
+    right: 160px;
+}
+.u {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 240px;
+    right: 320px;
+}
+
+.v {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 240px;
+    right: 480px;
+}
+
+.w {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    right: 400px;
+}
+
+.aa {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    right: 400px;
+}
+
+.ab {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    right: 240px;
+}
+
+.ac {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    right: 80px;
+}
+
+.ad {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 400px;
+    right: 0px;
+}
+
+.ae {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 400px;
+    right: 160px;
+}
+
+.af {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 400px;
+    right: 320px;
+}
+.ag {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 400px;
+    right: 480px;
+}
+
+.ah {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 480px;
+    right: 400px;
+}
+
+.ai {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 480px;
+    right: 240px;
+}
+
+.aj {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 480px;
+    right: 80px;
+}
